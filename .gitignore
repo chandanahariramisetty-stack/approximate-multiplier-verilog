@@ -1,0 +1,11 @@
+# Simulation executables
+sim_*
+pp_test
+
+# Backup Verilog files
+*_backup.v
+
+# Temporary files
+*.vcd
+*.out
+*.log
